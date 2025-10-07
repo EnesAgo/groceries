@@ -15,13 +15,13 @@ export default function TabLayout() {
         tabBarActiveTintColor: '#A1CEDC',
         tabBarInactiveTintColor: '#fff',
       }}>
-      <Tabs.Screen
-        name="list"
-        options={{
-          title: 'Groceries',
-          tabBarIcon: ({ color }) => <FontAwesome name="list" size={24} color={color} />,
-        }}
-      />
+        <Tabs.Screen
+            name="index"
+            options={{
+                title: 'Groceries',
+                tabBarIcon: ({ color }) => <FontAwesome name="list" size={24} color={color} />,
+            }}
+        />
       <Tabs.Screen
         name="add"
         options={{

@@ -20,7 +20,7 @@ export default function AddScreen() {
     try {
       await addGrocery(groceryName.trim(), selectedPerson);
       setGroceryName('');
-      router.push('/list');
+      router.push('/');
     } finally {
       setIsSubmitting(false);
     }
